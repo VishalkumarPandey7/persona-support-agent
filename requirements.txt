@@ -1,0 +1,5 @@
+streamlit
+groq
+cohere
+python-dotenv
+numpy
