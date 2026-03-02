@@ -1,8 +1,6 @@
 # 🤖 Persona Adaptive Support Agent
 
 An AI-powered intelligent customer support system that adapts responses based on user persona and automatically escalates high-risk cases to human executives.
-## 🔗 Live & Related Links
-- *Live Application:*https://persona-support-agent-cas6antvk4jlgmwuqhlzji.streamlit.app/
 
 🚀 Built with:
 - Groq (LLM)
@@ -15,7 +13,7 @@ An AI-powered intelligent customer support system that adapts responses based on
 ## 🌐 Live Demo
 
 🔗 **Streamlit App:**  
-https://YOUR-STREAMLIT-LINK.streamlit.app
+[https://YOUR-STREAMLIT-LINK.streamlit.app](https://persona-support-agent-cas6antvk4jlgmwuqhlzji.streamlit.app/)
 
 ---
 
